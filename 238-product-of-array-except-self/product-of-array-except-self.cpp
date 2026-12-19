@@ -3,16 +3,14 @@ public:
     vector<int> productExceptSelf(vector<int>& nums) {
         int n = nums.size();
         vector<int> ans(n);
-        int prefix = 1;
-        ans[0] = prefix;
+        ans[0] = 1;
         for (int i = 1; i < n; i++) {
             ans[i] = ans[i - 1] * nums[i - 1];
         }
-        int oldSuffix = 1, newSuffix;
+        int suffix = 1;
         for (int i = n - 1; i >= 0; i--) {
-            ans[i] = ans[i] * oldSuffix;
-            newSuffix = oldSuffix * nums[i];
-            oldSuffix = newSuffix;
+            ans[i] = ans[i] * suffix;
+            suffix = suffix * nums[i];
         }
         return ans;
     }
