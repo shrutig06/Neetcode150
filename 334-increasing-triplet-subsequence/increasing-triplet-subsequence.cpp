@@ -8,7 +8,6 @@ public:
             } else if (nums[i] < secondMin && firstMin < nums[i]) {
                 secondMin = min(nums[i], secondMin);
             } else if (nums[i] > firstMin && nums[i] > secondMin) {
-                cout<<firstMin<<" "<<secondMin<<" ";
                 return true;
             }
         }
