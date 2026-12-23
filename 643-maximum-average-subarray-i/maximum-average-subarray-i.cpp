@@ -7,7 +7,7 @@ public:
         while (end < n) {
             totalSum += nums[end];
             if ((end - start + 1) == k) {
-                double avg = double(totalSum / k);
+                double avg = totalSum / k;
                 maxAvg = max(maxAvg, avg);
                 if (start < n)
                     totalSum -= nums[start];
