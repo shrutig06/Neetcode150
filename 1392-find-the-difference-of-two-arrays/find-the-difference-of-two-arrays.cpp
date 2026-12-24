@@ -22,8 +22,8 @@ public:
         for (auto ele : st)
             v.push_back(ele);
         ans.push_back(v);
-        v.clear();
-        st.clear();
+        // v.clear();
+        // st.clear();
         return ans;
     }
 };
