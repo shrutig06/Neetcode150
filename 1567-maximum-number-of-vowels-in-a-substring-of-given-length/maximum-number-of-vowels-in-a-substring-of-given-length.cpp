@@ -8,7 +8,7 @@ public:
     int maxVowels(string s, int k) {
         int slen = s.length();
         int start = 0, end = 0;
-        int maxCnt = INT_MIN, cnt = 0;
+        int maxCnt = 0, cnt = 0;
         while (end < slen) {
             if (isVowel(s[end])) {
                 cnt++;
