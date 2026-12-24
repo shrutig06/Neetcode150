@@ -1,8 +1,9 @@
 class Solution {
 public:
     bool isVowel(char ch) {
-        string vowels = "aeiou";
-        return vowels.find(ch) != string::npos;
+        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u')
+            return true;
+        return false;
     }
     int maxVowels(string s, int k) {
         int slen = s.length();
