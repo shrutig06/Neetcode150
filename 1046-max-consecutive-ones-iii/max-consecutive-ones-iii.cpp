@@ -7,14 +7,12 @@ public:
         while (end < vsize) {
             if (nums[end] == 0)
                 zeroCnt++;
-            if (zeroCnt <= k) {
-                int len = end - start + 1;
-                maxLen = max(len, maxLen);
-            } else if (zeroCnt > k) {
+            while (zeroCnt > k) {
                 if (nums[start] == 0)
                     zeroCnt--;
                 start++;
             }
+            maxLen = max(maxLen, end - start + 1);
             end++;
         }
         return maxLen;
