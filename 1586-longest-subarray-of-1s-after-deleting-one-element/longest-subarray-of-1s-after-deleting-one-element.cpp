@@ -7,7 +7,7 @@ public:
         while (end < vsize) {
             if (nums[end] != 1)
                 notOneCnt++;
-            if (notOneCnt > 1) {
+            while (notOneCnt > 1) {
                 if (nums[start] != 1)
                     notOneCnt--;
                 start++;
