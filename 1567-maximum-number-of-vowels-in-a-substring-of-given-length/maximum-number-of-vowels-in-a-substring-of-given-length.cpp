@@ -12,9 +12,7 @@ public:
             if (isVowel(s[end])) {
                 cnt++;
             }
-
             if (end - start + 1 == k) {
-                cout<<cnt<<" ";
                 maxCnt = max(maxCnt, cnt);
                 if (isVowel(s[start]))
                     cnt--;
