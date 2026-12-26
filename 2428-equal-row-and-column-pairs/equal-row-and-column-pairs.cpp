@@ -7,28 +7,21 @@ public:
         for (int i = 0; i < nrow; i++) {
             string s = "";
             for (int j = 0; j < ncol; j++) {
-                s += to_string(grid[i][j])+"$";
+                s += to_string(grid[i][j]) + "$";
             }
             mrow[s]++;
         }
         for (int i = 0; i < ncol; i++) {
             string s = "";
             for (int j = 0; j < nrow; j++) {
-                s += to_string(grid[j][i])+"$";
+                s += to_string(grid[j][i]) + "$";
             }
             mcol[s]++;
         }
-
-        // for (auto x : mrow) {
-        //     cout << x.first << " " << x.second << endl;
-        // }
-        // for (auto x : mcol) {
-        //     cout << x.first << " " << x.second << endl;
-        // }
         for (auto x : mrow) {
             auto it = mcol.find(x.first);
             if (it != mcol.end()) {
-                ans += mcol[x.first] * x.second;
+                ans += it->second * x.second;
             }
         }
         return ans;
