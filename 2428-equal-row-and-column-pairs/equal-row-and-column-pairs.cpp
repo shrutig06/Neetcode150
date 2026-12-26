@@ -16,14 +16,15 @@ public:
             for (int j = 0; j < nrow; j++) {
                 s += to_string(grid[j][i]) + "$";
             }
+            ans+=mrow[s];
             mcol[s]++;
         }
-        for (auto x : mrow) {
-            auto it = mcol.find(x.first);
-            if (it != mcol.end()) {
-                ans += it->second * x.second;
-            }
-        }
+        // for (auto x : mrow) {
+        //     auto it = mcol.find(x.first);
+        //     if (it != mcol.end()) {
+        //         ans += it->second * x.second;
+        //     }
+        // }
         return ans;
     }
 };
