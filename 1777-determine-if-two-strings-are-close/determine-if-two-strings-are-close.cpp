@@ -3,7 +3,7 @@ public:
     bool closeStrings(string word1, string word2) {
         if(word1.length()!=word2.length()) return false;
         unordered_map<char, int> mp1, mp2;
-        vector<int> v1, v2;
+        vector<int> v1(26), v2(26);
         for (int i = 0; i < word1.length(); i++) {
             mp1[word1[i]]++;
         }
